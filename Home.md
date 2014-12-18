@@ -1,6 +1,6 @@
 Welcome to my wiki. I plan to document everything I've come across that I deem important.
 ## Android Related
-* [Android References](https://github.com/wllmtrng/wiki/wiki/Android-References)
+* [Android References](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-References)
 
 ## Online Courses
 Summary of classes that I have taken online to further enrich a topic of interest.
