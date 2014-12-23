@@ -68,4 +68,10 @@ Holds a bunch of child views and positions them in relation to each other.
 
 </RelativeLayout>
 ```
+<div><a href="RelativeLayoutExample"><img src="https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/RelativeLayoutExample.png" align="left" height="656" width="370"></a></div>
 
+References
+* [Android Tutorial for Beginners Part 1](http://www.raywenderlich.com/78574/android-tutorial-for-beginners-part-1)
+* [RelativeLayout example](http://www.mkyong.com/android/android-relativelayout-example/)
+* [Android Tutorial for Beginners Part 2](http://www.raywenderlich.com/78576/android-tutorial-for-beginners-part-2)
+* [Android Tutorial for Beginners Part 3](http://www.raywenderlich.com/78578/android-tutorial-for-beginners-part-3)
