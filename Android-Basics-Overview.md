@@ -1,6 +1,6 @@
 ## SDK Versions
 Prior to Android Studio, to specify target and minimum SDK version, editing the `AndroidManifest.xml` file under `app/manifests` was the method:
-```
+```xml
 <uses-sdk
 android:targetSdkVersion="21"
 android:minSdkVersion="16" />
@@ -15,7 +15,7 @@ In order to compile for multiple targets, the `AndroidManifest.xml` file would h
 
 ### Relative Layouts
 Holds a bunch of child views and positions them in relation to each other.
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="fill_parent"
@@ -75,7 +75,7 @@ Lines up children in either `horizontal` or `vertical` orientation.
 * `layout_weight`: Expands the view to a proportion of its parents so the parent weight is the sum of all child view widgets.
 * `layout_gravity`: Sets horizontal and vertical positions within the parent. Example values: `left`, `right`, `center_vertical`, etc. Previous values can be assigned like this: `top|center_horizontal`.
 * `gravity`: For content within the view itself. Example values: `left`, `right`, and `center`.
-```
+```xml
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="fill_parent"
     android:layout_height="fill_parent"
@@ -108,7 +108,7 @@ Lines up children in either `horizontal` or `vertical` orientation.
 Example for setting a TextView in Java:
 
 Main Activity File:
-```
+```java
 public class MainActivity extends ActionBarActivity {
 
     TextView mainTextView;
@@ -133,7 +133,7 @@ public class MainActivity extends ActionBarActivity {
 }
 ```
 Layout File:
-```
+```xml
     <TextView
         android:id="@+id/main_textview"
         android:layout_width="wrap_content"
@@ -147,7 +147,7 @@ Layout File:
 ####Button Example:
 
 Layout File:
-```
+```xml
 <!-- Set OnClickListener to trigger results when pressed -->
 <Button
     android:id="@+id/main_button"
@@ -159,7 +159,7 @@ Layout File:
 ```
 
 Activity File:
-```
+```java
     Button mainButton;
 
     @Override
@@ -178,7 +178,7 @@ Activity File:
 ```
 
 ### Visuals
-```
+```xml
     <!-- Shows an image from your drawable resources -->
     <ImageView
         android:layout_width="wrap_content"
@@ -192,7 +192,7 @@ Activity File:
 Get user input by using EditText.
 
 Layout File:
-```
+```xml
 <!-- Displays keyboard when touched -->
 <EditText
     android:id="@+id/main_edittext"
@@ -206,12 +206,12 @@ Layout File:
 The special attribute `hint` is used as a placeholder in the input field. The app will overwrite it once the user starts typing.
 
 `strings.xml`:
-```
+```xml
 <string name="hint">A Name</string>
 ```
 
 Activity File:
-```
+```java
     TextView mainTextView;
     Button mainButton;
     EditText mainEditText;
