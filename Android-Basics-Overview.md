@@ -144,8 +144,103 @@ Layout File:
 ```
 
 ### Buttons and Listeners
+####Button Example:
 
+Layout File:
+```
+<!-- Set OnClickListener to trigger results when pressed -->
+<Button
+    android:id="@+id/main_button"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="20dp"
+    android:layout_marginLeft="20dp"
+    android:text="@string/button" />
+```
 
+Activity File:
+```
+    Button mainButton;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        mainButton = (Button)findViewById(R.id.main_button);
+        mainButton.setOnClickListener(this);
+    }
+
+    @Override
+    public void onClick(View v) {
+        mainTextView.setText("Button Pressed");
+    }
+```
+
+### Visuals
+```
+    <!-- Shows an image from your drawable resources -->
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="20dp"
+        android:src="@drawable/ic_launcher" />
+```
+
+### Involving the Keyboard
+Get user input by using EditText.
+
+Layout File:
+```
+<!-- Displays keyboard when touched -->
+<EditText
+    android:id="@+id/main_edittext"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="20dp"
+    android:layout_marginLeft="20dp"
+    android:hint="@string/hint" />
+```
+
+The special attribute `hint` is used as a placeholder in the input field. The app will overwrite it once the user starts typing.
+
+`strings.xml`:
+```
+<string name="hint">A Name</string>
+```
+
+Activity File:
+```
+    TextView mainTextView;
+    Button mainButton;
+    EditText mainEditText;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        // 1. Access the TextView defined in layout XML
+        // and then set its text
+        mainTextView = (TextView)findViewById(R.id.main_textview);
+        mainTextView.setText("Set in Java!");
+
+        mainButton = (Button)findViewById(R.id.main_button);
+        mainButton.setOnClickListener(this);
+
+        mainEditText = (EditText)findViewById(R.id.main_edittext);
+
+    }
+
+    @Override
+    public void onClick(View v) {
+        // Take what was typed into the EditText
+        // and use in TextView
+        mainTextView.setText(mainEditText.getText().toString()
+                + " is learning Android development!");
+    }
+```
 References
 * [Android Tutorial for Beginners Part 1](http://www.raywenderlich.com/78574/android-tutorial-for-beginners-part-1)
 * [Android Tutorial for Beginners Part 2](http://www.raywenderlich.com/78576/android-tutorial-for-beginners-part-2)
