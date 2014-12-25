@@ -341,6 +341,9 @@ The snippet of code supplying `mainListView` the data source `mArrayAdapter`:
 ```
 In here, the `mArrayAdapter` is instantiated with an interesting argument, `android.R.layout.simple_list_item_1`, which exists for convenience. `simple_list_item_1` is a `TextView` XML object used for displaying a single string per `ListView` item.
 
+Here is what the example looks like:
+![https://github.com/wllmtrng/wllmtrng.github.io/blob/images/Android_Basics_Overview/listview.png](https://github.com/wllmtrng/wllmtrng.github.io/blob/images/Android_Basics_Overview/listview.png)
+
 `simple_list_item_2` also exists, which is generally used like this:
 ![https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/simple_list_item_2.png](https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/simple_list_item_2.png)
 
