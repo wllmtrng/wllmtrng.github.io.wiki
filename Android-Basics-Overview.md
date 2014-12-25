@@ -346,8 +346,10 @@ Here is what the example looks like:
 ![https://github.com/wllmtrng/wllmtrng.github.io/blob/images/Android_Basics_Overview/listview.png](https://github.com/wllmtrng/wllmtrng.github.io/blob/images/Android_Basics_Overview/listview.png)
 
 `simple_list_item_2` also exists, which is generally used like this:
+
 ![https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/simple_list_item_2.png](https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/simple_list_item_2.png)
 
+### Detecting List Selections
 
 
 References
