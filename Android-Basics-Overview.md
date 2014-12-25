@@ -247,35 +247,101 @@ Visualizes a list of items.
 
 Layout File:
 ```xml
-<!-- List whose dataset is defined in code with an adapter -->
-<ListView
-    android:id="@+id/main_listview"
-    android:layout_width="match_parent"
-    android:layout_height="0dp"
-    android:layout_weight="1"
-    android:layout_marginTop="20dp" />
+    <!-- List whose dataset is defined in code with an adapter -->
+    <!-- Fills as much space as possible when layout_weight="1" is used -->
+    <ListView
+        android:id="@+id/main_listview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="20dp" />
 ```
 
 Activity File:
+```java
+public class MainActivity extends ActionBarActivity implements View.OnClickListener {
+
+    TextView mainTextView;
+    Button mainButton;
+    EditText mainEditText;
+    ListView mainListView;
+    ArrayAdapter mArrayAdapter;
+    ArrayList mNameList = new ArrayList();
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        // 1. Access the TextView defined in layout XML
+        // and then set its text
+        mainTextView = (TextView)findViewById(R.id.main_textview);
+        mainTextView.setText("Set in Java!");
+
+        mainButton = (Button)findViewById(R.id.main_button);
+        mainButton.setOnClickListener(this);
+
+        mainEditText = (EditText)findViewById(R.id.main_edittext);
+
+        // 4. Access the ListView
+        mainListView = (ListView) findViewById(R.id.main_listview);
+
+        // Create an ArrayAdapter for the ListView
+        mArrayAdapter = new ArrayAdapter<String>(this,
+                        android.R.layout.simple_list_item_1,
+                        mNameList);
+
+        // Set the ListView to use the ArrayAdapter
+        mainListView.setAdapter(mArrayAdapter);
+
+    }
+
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        // Inflate the menu; this adds items to the action bar if it is present.
+        getMenuInflater().inflate(R.menu.menu_main, menu);
+        return true;
+    }
+
+    @Override
+    public void onClick(View v) {
+        // Take what was typed into the EditText
+        // and use in TextView
+        mainTextView.setText(mainEditText.getText().toString()
+                + " is learning Android development!");
+
+        // Also add that value to the list shown in the ListView
+        mNameList.add(mainEditText.getText().toString());
+        mArrayAdapter.notifyDataSetChanged();
+    }
+}
+```
+
+For the new variable declarations:
 ```java
 ListView mainListView;
 ArrayAdapter mArrayAdapter;
 ArrayList mNameList = new ArrayList();
 ```
+`mArrayAdapter is an example of an `adapter`, which sits between the `ListView` and the data it needs. `mNameList` is the data source the adapter binds to.
 
-Activity File `onCreate` method:
+The snippet of code supplying `mainListView` the data source `mArrayAdapter`:
 ```java
-// 4. Access the ListView
-mainListView = (ListView) findViewById(R.id.main_listview);
- 
-// Create an ArrayAdapter for the ListView
-mArrayAdapter = new ArrayAdapter(this,
-		android.R.layout.simple_list_item_1,
-		mNameList);
- 
-// Set the ListView to use the ArrayAdapter
-mainListView.setAdapter(mArrayAdapter);
+        // 4. Access the ListView
+        mainListView = (ListView) findViewById(R.id.main_listview);
+
+        // Create an ArrayAdapter for the ListView
+        mArrayAdapter = new ArrayAdapter<String>(this,
+                        android.R.layout.simple_list_item_1,
+                        mNameList);
+
+        // Set the ListView to use the ArrayAdapter
+        mainListView.setAdapter(mArrayAdapter);
 ```
+In here, the `mArrayAdapter` is instantiated with an interesting argument, `android.R.layout.simple_list_item_1`, which exists for convenience. `simple_list_item_1` is a `TextView` XML object used for displaying a single string. `simple_list_item_2` also exists, which is generally used like this:
+![https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/simple_list_item_2.png](https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/simple_list_item_2.png)
+
 
 
 References
