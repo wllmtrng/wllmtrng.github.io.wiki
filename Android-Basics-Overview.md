@@ -241,6 +241,43 @@ Activity File:
                 + " is learning Android development!");
     }
 ```
+
+### ListView
+Visualizes a list of items.
+
+Layout File:
+```xml
+<!-- List whose dataset is defined in code with an adapter -->
+<ListView
+    android:id="@+id/main_listview"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:layout_marginTop="20dp" />
+```
+
+Activity File:
+```java
+ListView mainListView;
+ArrayAdapter mArrayAdapter;
+ArrayList mNameList = new ArrayList();
+```
+
+Activity File `onCreate` method:
+```java
+// 4. Access the ListView
+mainListView = (ListView) findViewById(R.id.main_listview);
+ 
+// Create an ArrayAdapter for the ListView
+mArrayAdapter = new ArrayAdapter(this,
+		android.R.layout.simple_list_item_1,
+		mNameList);
+ 
+// Set the ListView to use the ArrayAdapter
+mainListView.setAdapter(mArrayAdapter);
+```
+
+
 References
 * [Android Tutorial for Beginners Part 1](http://www.raywenderlich.com/78574/android-tutorial-for-beginners-part-1)
 * [Android Tutorial for Beginners Part 2](http://www.raywenderlich.com/78576/android-tutorial-for-beginners-part-2)
