@@ -336,7 +336,7 @@ Here is what the example looks like:
 ### Detecting List Selections
 
 
-References
+##References
 * [Android Tutorial for Beginners Part 1](http://www.raywenderlich.com/78574/android-tutorial-for-beginners-part-1)
 * [Android Tutorial for Beginners Part 2](http://www.raywenderlich.com/78576/android-tutorial-for-beginners-part-2)
 * [RelativeLayout example](http://www.mkyong.com/android/android-relativelayout-example/)
