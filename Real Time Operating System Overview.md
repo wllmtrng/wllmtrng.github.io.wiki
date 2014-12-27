@@ -26,5 +26,6 @@ A real time operating system is an operating system intended to serve applicatio
 
 The design goal of a RTOS is not high throughput, but rather the ability to guarantee deterministic behavior. A RTOS provides the ability to determine when and how long a task can be performed.
 
+## References
 * [http://www.faqs.org/faqs/realtime-computing/faq/](http://www.faqs.org/faqs/realtime-computing/faq/)
 * [http://www.qnx.com/developers/articles/article_298_1.html](http://www.qnx.com/developers/articles/article_298_1.html)
