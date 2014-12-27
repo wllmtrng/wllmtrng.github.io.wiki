@@ -335,20 +335,20 @@ Here is what the example looks like:
 
 ### Detecting List Selections
 To detect list selections, the `MainActivity` needs to implement the `AdapterView.OnItemClickListener` interface.
-```
+```java
 public class MainActivity extends ActionBarActivity implements View.OnClickListener, AdapterView.OnItemClickListener {
 ```
 
 Use the IDE to automatically implement the required methods for the interface, which will create an empty method called `onItemClick`.
 
 At the end of `onCreate`, add:
-```
+```java
 // 5. Set this activity to react to list items being pressed
 mainListView.setOnItemClickListener(this);
 ```
 
 To demonstrate the functionality of clicking the `ListView` item:
-```
+```java
 @Override
 public void onItemClick(AdapterView<?> parent, View view, int position, long id) {
  
@@ -358,7 +358,83 @@ public void onItemClick(AdapterView<?> parent, View view, int position, long id)
 }
 ```
 
-## The Action Bar
+### The Action Bar
+To demonstrate the usage of the Action Bar, the sharing feature will be added to the action bar to get something like this:
+
+![https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/share-480x211.png](https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/share-480x211.png)
+
+First, add the `ShareActionProvider` to the Action Bar by editing `res/menu/menu_main.xml` to look like this:
+```xml
+<!-- Defines the menu item that will appear on the Action Bar in MainActivity -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+      xmlns:omgandroid="http://schemas.android.com/apk/res-auto">
+    <!-- Share item -->
+    <item
+        android:id="@+id/menu_item_share"
+        android:title="Share"
+        omgandroid:showAsAction="ifRoom"
+        omgandroid:actionProviderClass= "android.support.v7.widget.ShareActionProvider" />
+</menu>
+```
+
+In the main activity file add the `ShareActionProvider` with the rest of the variables:
+```java
+ShareActionProvider mShareActionProvider;
+```
+
+When importing `ShareActionProvider`, make sure to import the v7 class:
+```java
+import android.support.v7.widget.ShareActionProvider;
+```
+
+Then, add the following two methods to the class:
+
+```java
+@Override
+public boolean onCreateOptionsMenu(Menu menu) {
+ 
+    // Inflate the menu.
+    // Adds items to the action bar if it is present.
+    getMenuInflater().inflate(R.menu.menu_main, menu);
+ 
+    // Access the Share Item defined in menu XML
+    MenuItem shareItem = menu.findItem(R.id.menu_item_share);
+ 
+    // Access the object responsible for
+    // putting together the sharing submenu
+    if (shareItem != null) {
+        mShareActionProvider = (ShareActionProvider) MenuItemCompat.getActionProvider(shareItem);
+    }
+ 
+    // Create an Intent to share your content
+    setShareIntent();
+ 
+    return true;
+}
+ 
+private void setShareIntent() {
+ 
+    if (mShareActionProvider != null) {
+ 
+        // create an Intent with the contents of the TextView
+        Intent shareIntent = new Intent(Intent.ACTION_SEND);
+        shareIntent.setType("text/plain");
+        shareIntent.putExtra(Intent.EXTRA_SUBJECT, "Android Development");
+        shareIntent.putExtra(Intent.EXTRA_TEXT, mainTextView.getText());
+ 
+        // Make sure the provider knows
+        // it should work with that Intent
+        mShareActionProvider.setShareIntent(shareIntent);
+    }
+}
+```
+
+At the end of onClick add:
+```java
+// 6. The text you'd like to share has changed,
+// and you need to update
+setShareIntent();
+```
 
 ##References
 * [Android Tutorial for Beginners Part 1](http://www.raywenderlich.com/78574/android-tutorial-for-beginners-part-1)
