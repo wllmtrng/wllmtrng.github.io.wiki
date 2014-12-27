@@ -334,7 +334,31 @@ Here is what the example looks like:
 ![https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/simple_list_item_2.png](https://raw.githubusercontent.com/wllmtrng/wllmtrng.github.io/images/Android_Basics_Overview/simple_list_item_2.png)
 
 ### Detecting List Selections
+To detect list selections, the `MainActivity` needs to implement the `AdapterView.OnItemClickListener` interface.
+```
+public class MainActivity extends ActionBarActivity implements View.OnClickListener, AdapterView.OnItemClickListener {
+```
 
+Use the IDE to automatically implement the required methods for the interface, which will create an empty method called `onItemClick`.
+
+At the end of `onCreate`, add:
+```
+// 5. Set this activity to react to list items being pressed
+mainListView.setOnItemClickListener(this);
+```
+
+To demonstrate the functionality of clicking the `ListView` item:
+```
+@Override
+public void onItemClick(AdapterView<?> parent, View view, int position, long id) {
+ 
+    // Log the item's position and contents
+    // to the console in Debug
+    Log.d("omg android", position + ": " + mNameList.get(position));
+}
+```
+
+## The Action Bar
 
 ##References
 * [Android Tutorial for Beginners Part 1](http://www.raywenderlich.com/78574/android-tutorial-for-beginners-part-1)
