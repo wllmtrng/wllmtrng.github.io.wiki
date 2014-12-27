@@ -1,10 +1,10 @@
 Welcome to my wiki. I plan to document everything I've come across that I deem important.
-## On General Software Stuff
+### On General Software Stuff
 * [Real Time Operating System Overview](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Real-Time-Operating-System-Overview)
 
-## On Android
+### On Android
 * [Android Basics](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-Basics-Overview)
 
-## On Online Courses
+### On Online Courses
 Summary of classes that I have taken online to further enrich a topic of interest.
 * [MITx: 15.390x Entrepreneurship 101: Who is your customer?](https://github.com/wllmtrng/wllmtrng.github.io/wiki/MITx:-15.390x-Entrepreneurship-101:-Who-is-your-customer%3F)
