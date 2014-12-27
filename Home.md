@@ -1,4 +1,7 @@
 Welcome to my wiki. I plan to document everything I've come across that I deem important.
+## On General Software Stuff
+* [https://github.com/wllmtrng/wllmtrng.github.io/wiki/Real-Time-Operating-System-Overview](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Real-Time-Operating-System-Overview)
+
 ## On Android
 * [Android Basics](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-Basics-Overview)
 
