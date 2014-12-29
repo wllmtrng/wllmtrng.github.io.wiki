@@ -3,4 +3,4 @@ Recommended development environment is the [Tegra Android Development Pack](http
 ##### Tutorials
 * [OpenCV Hello World Camera Example](http://docs.opencv.org/doc/tutorials/introduction/android_binary_package/dev_with_OCV_on_Android.html#dev-with-ocv-on-android)
     * Tutorial on using the CameraView on OpenCV.
-    * [Gist source Code of completed example](https://gist.github.com/wllmtrng/e874c1b59b3add14bade)
+    * [Gist](https://gist.github.com/wllmtrng/e874c1b59b3add14bade) of Source Code
