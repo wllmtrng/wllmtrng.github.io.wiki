@@ -53,6 +53,7 @@
 * Compass
 * GPS
 * Gyroscope
+*Equipped with MPU-9150, which is a System in Package that contains a 3-axis gyroscope, 3-axis compass, and 3-axis accelerometer. 
 
 ### Certifications
 * North America: FCC/IC, CEC BCS, UL, PTCRB
