@@ -24,7 +24,7 @@ A _content provider_ manages a shared set of app data. You can store the data in
 **Broadcast receivers**
 A _broadcast receiver is a component that responds to the system-wide broadcast announcements. Many broadcasts originate from the system--for example, a broadcast announcing that the screen has turned off, the battery is low, or a picture was captured.
 
-## Activating Components
+### Activating Components
 Activities, services, and broadcast receivers are activated by the `Intent` object. Intents bind individual components to each other at runtime.
 
 For activities and services, an intent defines the action to perform (for example, to "view" or "send" something) and may specify the URI of the data to act on.
