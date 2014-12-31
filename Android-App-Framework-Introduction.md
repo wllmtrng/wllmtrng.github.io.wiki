@@ -34,7 +34,7 @@ For broadcast receivers, the intent simply defines the announcement being broadc
 The other component type, content provider, is activated when targeted a request from a `ContentResolver`.
 
 There are separate methods for activating each type of component:
-* Start an activity by passing an `Intent` to `startActivity()` or `startActivtityForResult()`
+* Start an activity by passing an `Intent` to `startActivity()` or `startActivityForResult()`
 * You can start a service (or give new instructions to an ongoing service) by passing an `Intent` to `startService()`. Or you can bind to the service by passing an `Intent` to `bindService()`.
 * You can initiate a broadcast by passing an `Intent` to methods like `sendBroadcast()`.
 * You can perform a query to a content provider by calling `query()` on a `Contentresolver`.
