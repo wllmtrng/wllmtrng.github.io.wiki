@@ -44,4 +44,4 @@ There are separate methods for activating each type of component:
 ## App Resources
 
 ## References
-[http://developer.android.com/guide/components/fundamentals.html](http://developer.android.com/guide/components/fundamentals.html)
+* [http://developer.android.com/guide/components/fundamentals.html](http://developer.android.com/guide/components/fundamentals.html)
