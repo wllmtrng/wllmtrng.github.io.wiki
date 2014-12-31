@@ -2,7 +2,7 @@
 * [Real Time Operating System Overview](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Real-Time-Operating-System-Overview)
 
 ### On Android
-* [Basics](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-Basics)
+* [UI Basics](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-Basics)
 * [FAQ](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-FAQ)
 
 #### On Project Tango
