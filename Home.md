@@ -1,6 +1,6 @@
 ### On General Software Stuff
 * [Real Time Operating System Overview](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Real-Time-Operating-System-Overview)
-* [Java Access Specifiers](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Java-Access-Level-Modifiers)
+* [Java Access Level Specifiers](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Java-Access-Level-Modifiers)
 
 ### On Android
 * [App Framework Introduction](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-App-Framework-Introduction)
