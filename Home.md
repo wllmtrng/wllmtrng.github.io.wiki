@@ -1,3 +1,4 @@
+
 ### On General Software Stuff
 * [Real Time Operating System Overview](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Real-Time-Operating-System-Overview)
 * [Java Access Level Specifiers](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Java-Access-Level-Modifiers)
@@ -16,6 +17,7 @@
 * [Getting Started](https://github.com/wllmtrng/wllmtrng.github.io/wiki/OpenCV-Android-Getting-Started)
 
 #### On Stuff I Learned from Project Euler
+* [https://github.com/wllmtrng/wllmtrng.github.io/wiki/Prime-Numbers](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Prime-Numbers)
 
 
 ### On Online Courses
