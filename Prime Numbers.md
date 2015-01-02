@@ -1,4 +1,4 @@
-## Testing for Prime.
+## Testing for Prime
 If a number `n` is not a prime, it can be factored as:
 ```
 n = a*b
