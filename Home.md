@@ -16,7 +16,7 @@
 #### On OpenCV Development on Android
 * [Getting Started](https://github.com/wllmtrng/wllmtrng.github.io/wiki/OpenCV-Android-Getting-Started)
 
-#### On Stuff I Learned from Project Euler
+### On Stuff I Learned from Project Euler
 * [https://github.com/wllmtrng/wllmtrng.github.io/wiki/Prime-Numbers](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Prime-Numbers)
 
 
