@@ -14,8 +14,8 @@ Further optimization of this algorithm is explained in detail by Jonathon Sorens
 
 ## Python Example
 ```python
-def sievesOfErtosthenes(n):
-    """ Returns a list of prime numbers up to n using sieve of Eratosthenes algorithm"""
+def sievesOfEratosthenes(n):
+    """ Returns a list of prime numbers up to n using sieve of Eratosthenes"""
     # Create a list of integers from 0 to N, and mark them all as primes
     a = [True] * (n+1)
     a[0] = a[1] = False
