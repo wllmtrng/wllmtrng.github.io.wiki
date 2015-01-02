@@ -1,6 +1,14 @@
+## Testing for Prime.
+If a number `n` is not a prime, it can be factored as:
+```
+n = a*b
+```
+If both `a` and `b` are greater than the square root of `n`, then `a*b` is greater than `n`. Therefore either `a` or `b` must be less than or equal to the square root of `n`. To check if `n` is prime, we only need to test if there is a prime factor for less than or equal to the square root of `n`.
+ 
+## Sieve of Eratosthenes
 The sieve of Eratosthenes is one of the most efficient ways to find all of the smaller primes.
 
-## Algorithm Description
+### Algorithm Description
 A prime number is a natural number which has exactly two distinct natural number divisors: 1 and itself.
 
 To find all the prime numbers less than or equal to a given integer _n_ by Eratosthenes' method:
@@ -12,7 +20,7 @@ To find all the prime numbers less than or equal to a given integer _n_ by Erato
 
 Further optimization of this algorithm is explained in detail by Jonathon Sorenson, in [An Introduction to Prime Number Sieves](ftp://ftp.cs.wisc.edu/pub/techreports/1990/TR909.pdf).
 
-## Python Example
+### Python Example
 ```python
 def sieveOfEratosthenes(n):
     """ Returns a list of prime numbers up to n using sieve of Eratosthenes"""
