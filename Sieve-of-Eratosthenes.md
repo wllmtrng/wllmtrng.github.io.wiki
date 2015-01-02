@@ -12,5 +12,28 @@ To find all the prime numbers less than or equal to a given integer _n_ by Erato
 
 Further optimization of this algorithm is explained in detail by Jonathon Sorenson, in [An Introduction to Prime Number Sieves](ftp://ftp.cs.wisc.edu/pub/techreports/1990/TR909.pdf).
 
+## Python Example
+```python
+def sievesOfErtosthenes(n):
+    """ Returns a list of prime numbers up to n using sieve of Eratosthenes algorithm"""
+    # Create a list of integers from 0 to N, and mark them all as primes
+    a = [True] * (n+1)
+    a[0] = a[1] = False
+    # Starting from 2, mark all multiples as false to indicate they are not prime
+    for i in range(2,n+1):
+        j = i+i
+        while j <= n:
+            if a[j] == True:
+                a[j] = False
+            j += i
+
+    primes = []
+    for (i, isprime) in enumerate(a):
+        if isprime:
+            primes.append(i)
+
+    return primes
+```
+
 ## References
 * [http://en.wikipedia.org/wiki/Sieve_of_Eratosthenes](http://en.wikipedia.org/wiki/Sieve_of_Eratosthenes)
