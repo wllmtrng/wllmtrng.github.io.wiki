@@ -22,7 +22,7 @@ A _service_ is a component that runs in the background to perform long-running o
 A _content provider_ manages a shared set of app data. You can store the data in the file system, an SQLite database, on the web, or any other persistent storage location your app can access.
 
 **Broadcast receivers**
-A _broadcast receiver is a component that responds to the system-wide broadcast announcements. Many broadcasts originate from the system--for example, a broadcast announcing that the screen has turned off, the battery is low, or a picture was captured.
+A _broadcast receiver_ is a component that responds to the system-wide broadcast announcements. Many broadcasts originate from the system--for example, a broadcast announcing that the screen has turned off, the battery is low, or a picture was captured.
 
 ### Activating Components
 Activities, services, and broadcast receivers are activated by the `Intent` object. Intents bind individual components to each other at runtime.
