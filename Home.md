@@ -4,10 +4,14 @@
 * [Java Access Level Specifiers](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Java-Access-Level-Modifiers)
 
 ### On Android
+#### Summaries
 * [App Framework Introduction](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-App-Framework-Introduction)
-* [Development Basics](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-Development-Basics)
 * [Diagrams](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-Diagrams)
 * [FAQ](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-FAQ)
+
+#### Tutorials
+* [Development Basics](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-Development-Basics)
+
 
 #### On Project Tango
 * [Specifications](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Project-Tango-Tablet-SDK-Specifications)
