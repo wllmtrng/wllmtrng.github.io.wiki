@@ -40,6 +40,14 @@ There are separate methods for activating each type of component:
 * You can perform a query to a content provider by calling `query()` on a `Contentresolver`.
 
 ## Manifest File
+The Android system reads the `AndroidManifest.xml` file to find out what components exists in an application. Every app must declare all its components in this file, which must be at the root of the app project directory.
+
+The manifest is responsible for:
+* Identifying any user permissions the app requires, such as Internet access or read-access to the user's contacts.
+* Declaring the minimum API Level required by the app, based on which APIs the app uses.
+* Declaring hardware and software features used or required by the app, such as a camera, bluetooth services, or a multitouch screen.
+* API libraries the app needs to be linked against (other than the Android framework APIs), such as the Google Maps library.
+*  Declaring intent-filters for activities so that the Android system knows which activities can respond to which intents.
 
 ## App Resources
 
