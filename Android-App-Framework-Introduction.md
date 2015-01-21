@@ -50,6 +50,8 @@ The manifest is responsible for:
 *  Declaring intent-filters for activities so that the Android system knows which activities can respond to which intents.
 
 ## App Resources
+* Every resource that is included in an Android project will have a referenced resource ID generated. This can be used to reference the resource in code.
+* One of the most important aspects of providing resources separate from source code is the ability to provide alternative resources for different device configurations.
 
 ## References
 * [http://developer.android.com/guide/components/fundamentals.html](http://developer.android.com/guide/components/fundamentals.html)
