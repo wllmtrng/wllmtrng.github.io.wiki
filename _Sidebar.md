@@ -2,6 +2,7 @@
 ### On General Software Stuff
 * [[Real Time Operating System Overview]]
 * [[Java Access Level Modifiers]]
+* [[Singleton and Monostate Pattern]]
 
 ### On Android
 #### Summaries
