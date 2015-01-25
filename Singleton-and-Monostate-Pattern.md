@@ -213,5 +213,5 @@ The following example shows some of the useful features of Monostate pattern. It
 * Monostate is best used when you want the singular nature of the class to be transparent to users, or when you want to employ polymorphic derivatives of the single object.
 
 ## References
-*[http://www.objectmentor.com/resources/articles/SingletonAndMonostate.pdf](http://www.objectmentor.com/resources/articles/SingletonAndMonostate.pdf)
+* [http://www.objectmentor.com/resources/articles/SingletonAndMonostate.pdf](http://www.objectmentor.com/resources/articles/SingletonAndMonostate.pdf)
   * Derived from a chapter of The Principles, Patterns, and Practices of Agile Software Development, Robert C. Martin, Prentice Hall, 2002.
