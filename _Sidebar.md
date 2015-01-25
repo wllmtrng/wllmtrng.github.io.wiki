@@ -1,7 +1,7 @@
 
 ### On General Software Stuff
 * [[Real Time Operating System Overview]]
-* [[Java Access Level Specifiers]]
+* [[Java Access Level Modifiers]]
 
 ### On Android
 #### Summaries
