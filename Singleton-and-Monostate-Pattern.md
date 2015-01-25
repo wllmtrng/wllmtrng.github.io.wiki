@@ -211,3 +211,7 @@ The following example shows some of the useful features of Monostate pattern. It
 ## Conclusion
 * Singleton is best used when you have an existing class that you want to constrain through derivation, and you don't mind that everyone will have to call the `instance()` method to gain access.
 * Monostate is best used when you want the singular nature of the class to be transparent to users, or when you want to employ polymorphic derivatives of the single object.
+
+## References
+[SINGLETON and MONOSTATE][http://www.objectmentor.com/resources/articles/SingletonAndMonostate.pdf]
+  * This article is derived from a chapter of The Principles, Patterns, and Practices of Agile Software Development, Robert C. Martin, Prentice Hall, 2002.
