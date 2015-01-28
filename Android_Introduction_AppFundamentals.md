@@ -1,3 +1,4 @@
+#App Fundamentals
 * The Android operating system is a multi-user Linux system in which each app is a different user.
 * By default, the system assigns each app a unique Linux user ID (the ID is used only by the system and is unknown to the app). The system sets permissions for all the files in an app so the user ID assigned to that app can access them.
 * Each process has its own virtual machine (VM), so an app's code runs in isolation from other apps.
