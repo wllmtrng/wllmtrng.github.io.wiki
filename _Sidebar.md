@@ -5,13 +5,17 @@
 * [[Singleton and Monostate Pattern]]
 
 ### On Android
-#### Summaries
-* [[Android App Framework Introduction]]
+#### API Guides
 * [[Android Diagrams]]
-* [[Android FAQ]]
+
+##### Introduction
+* [App Fundamentals](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-App-Fundamentals)
 
 #### Tutorials
 * [[Android Development Basics]]
+
+#### Other
+* [[Android FAQ]]
 
 #### On Project Tango
 * [[Project Tango Tablet SDK Specifications]]
