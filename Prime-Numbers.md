@@ -46,3 +46,4 @@ def sieveOfEratosthenes(n):
 ## References
 * [http://en.wikipedia.org/wiki/Sieve_of_Eratosthenes](http://en.wikipedia.org/wiki/Sieve_of_Eratosthenes)
 * [http://stackoverflow.com/questions/5811151/why-do-we-check-upto-the-square-root-of-a-prime-number-to-determine-if-it-is-pri](http://stackoverflow.com/questions/5811151/why-do-we-check-upto-the-square-root-of-a-prime-number-to-determine-if-it-is-pri)
+* [http://math.stackexchange.com/questions/417909/primality-test-square-root-of-n](http://math.stackexchange.com/questions/417909/primality-test-square-root-of-n)
