@@ -9,7 +9,10 @@
 * [[Android Diagrams]]
 
 ##### Introduction
-* [App Fundamentals](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android-App-Fundamentals)
+* [App Fundamentals](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android_Introduction_AppFundamentals)
+
+##### App Components
+
 
 #### Tutorials
 * [[Android Development Basics]]
