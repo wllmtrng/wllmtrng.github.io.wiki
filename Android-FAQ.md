@@ -8,4 +8,4 @@ See [http://stackoverflow.com/questions/26431676/appcompat-v721-0-0-no-resource-
 
 **What is the difference between Action and ActionBarActivity?**
 
-See [[http://stackoverflow.com/questions/23089547/difference-between-activity-actionbaractivity](http://stackoverflow.com/questions/23089547/difference-between-activity-actionbaractivity)
+See [http://stackoverflow.com/questions/23089547/difference-between-activity-actionbaractivity](http://stackoverflow.com/questions/23089547/difference-between-activity-actionbaractivity)
