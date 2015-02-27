@@ -5,11 +5,15 @@
 * [[Singleton and Monostate Pattern]]
 
 ### On Android
+
+#### Introduction
+* [App Fundamentals](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android_Introduction_AppFundamentals)
+
+#### App Components
+* [Fragments](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android_AppComponents_Fragments)
+
 #### API Guides
 * [[Android Diagrams]]
-
-##### Introduction
-* [App Fundamentals](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android_Introduction_AppFundamentals)
 
 #### Tutorials
 * [[Android Development Basics]]
