@@ -10,7 +10,8 @@
 * [App Fundamentals](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android_Introduction_AppFundamentals)
 
 #### App Components
-* [Fragments](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android_AppComponents_Fragments)
+##### Activities
+* [Fragments](https://github.com/wllmtrng/wllmtrng.github.io/wiki/Android_AppComponents_Activities_Fragments)
 
 #### API Guides
 * [[Android Diagrams]]
