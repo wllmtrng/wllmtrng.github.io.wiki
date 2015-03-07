@@ -10,3 +10,25 @@ Figure 1. Example of how two UI modules defined by fragments can be combined int
 ![http://developer.android.com/images/fragment_lifecycle.png](http://developer.android.com/images/fragment_lifecycle.png)
 
 Figure 2. Fragment Lifecycle
+
+## Adding a user interface
+To provide a layout for a fragment, you must implement the `onCreateView()` callback method, which the Android system calls when it's time for the fragment to draw its layout. Your implementation of this method must return a `View` that is the root of your fragment's layout.
+
+```java
+public static class ExampleFragment extends Fragment {
+  @Override
+  public View onCreateView(layoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+    // Inflate the layout for this fragment
+    return inflater.inflate(R.layout.example_fragment, container, false);
+  }
+}
+```
+
+The `container` parameter passed to `onCreateView()` is the parent `ViewGroup` (from the activity's layout) in which your fragment layout will be inserted.
+
+The `inflate()` method takes three arguments:
+* The resource ID of the layout you want to inflate.
+* The `ViewGroup` to be parent of the inflated layout.
+* A boolean indicating whether the inflated layout should be attached to the `ViewGroup` during inflation. In this case it is false because the system is already inserting the inflated layout into the `container`.
+
+
