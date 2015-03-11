@@ -3,7 +3,7 @@ If a number `n` is not a prime, it can be factored as:
 ```
 n = a*b
 ```
-If both `a` and `b` are greater than the square root of `n`, then `a*b` is greater than `n`. Therefore either `a` or `b` must be less than or equal to the square root of `n`.
+If both `a` and `b` are greater than the square root of `n`, then `a*b` is greater than `n`. Therefore either `a` or `b` must be less than or equal to the square root of `n`. `n` must also have at least one prime factor <= `sqrt(n)`.
 
 ### Inferences
 * Every number `n` can at most have one prime factor greater than `sqrt(n)`.
