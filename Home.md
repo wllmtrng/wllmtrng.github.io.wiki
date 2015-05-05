@@ -7,11 +7,11 @@
 ### On Android
 * [[Android Reference]]
 
-#### On Project Tango
+### On Project Tango
 * [[Project Tango Tablet SDK Specifications]]
 * [[Project Tango Concepts]]
 
-#### On OpenCV Development on Android
+### On OpenCV Development on Android
 * [[OpenCV Android Getting Started]]
 
 ### On Stuff I Learned from Project Euler
