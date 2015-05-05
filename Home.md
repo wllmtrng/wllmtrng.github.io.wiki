@@ -5,7 +5,10 @@
 * [[Singleton and Monostate Pattern]]
 
 ### On Android
-* [[Android Reference]]
+* [[Android API Reference]]
+* [[Android Diagrams]]
+* [[Android FAQ]]
+* [[Android Development Basics]]
 
 ### On Project Tango
 * [[Project Tango Tablet SDK Specifications]]
