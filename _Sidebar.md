@@ -5,13 +5,16 @@
 * [[Singleton and Monostate Pattern]]
 
 ### On Android
-* [[Android Reference]]
+* [[Android API Reference]]
+* [[Android Diagrams]]
+* [[Android FAQ]]
+* [[Android Development Basics]]
 
-#### On Project Tango
+### On Project Tango
 * [[Project Tango Tablet SDK Specifications]]
 * [[Project Tango Concepts]]
 
-#### On OpenCV Development on Android
+### On OpenCV Development on Android
 * [[OpenCV Android Getting Started]]
 
 ### On Stuff I Learned from Project Euler
