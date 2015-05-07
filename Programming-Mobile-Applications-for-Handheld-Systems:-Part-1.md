@@ -45,6 +45,50 @@
   * View Listener Interfaces
     * `OnClickListener.onClick()`: View has been clicked.
     * `OnLongClickListener.onLongClick()`: View has been pressed and held.
+  * Displaying Views
+    * Views are organized in a tree.
+    * Displaying has multiple steps:
+      1. Measure - Get dimensions of the view by calling `onMeasure()`. Determines the size of the view and its children.
+      2. Layout - Position each view by calling `onLayout()`. Assigns a size and position to all its children.
+      3. Draw - Draw each view by calling `onDraw()`
+  * Handling View Events
+    * When creating custom views there are events that should be overridden.
+      * `onFocusChanged()`
+      * `onKeyUp(), onKeyDown()
+      * `onWindowVisibilityChanged()`
+* ViewGroup
+  * A ViewGroup is a invisible view that can contain other child Views. 
+  * Used for grouping and organizing a set of views.
+  * Also a base class for view containers and layouts.
+  * Predefined ViewGroups
+    * RadioGroup
+      * A ViewGroup containing a set of radio buttons. Only one button can be selected at any one instant.
+    * TimePicker
+      * Allows user to select a time.
+    * DatePicker
+      * Allows user to select a date.
+    * WebView
+      * Displays webpages.
+    * MapView
+      * Displays maps and allows the user to interact with them.
+* Adapters & AdapterViews
+  * AdapterViews are views whose children and data are managed by an adapter.
+  * Adapter manages the data and provides data views to the AdapterView.
+  * AdapterView displays the data views.
+  * ListView
+    * AdapterView displaying a scrollable list of selectable items.
+    * Items managed by a ListAdapter.
+    * ListView can filter the list of items based on text input.
+  * Spinner
+    * An AdapterView that provides a scrollable list of items.
+    * User can select one item from the list
+    * Items managed by a SpinnerAdapter
+  * Gallery
+    * A ViewGroup showing a horizontally scrolling list
+    * Items managed by a SpinnerAdapter
+
+
+    
 
 
 
