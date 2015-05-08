@@ -79,6 +79,8 @@
     * AdapterView displaying a scrollable list of selectable items.
     * Items managed by a ListAdapter.
     * ListView can filter the list of items based on text input.
+    * `addFooterView()`: Add a fixed view to appear at the bottom of the list.
+    * `addHeaderView()`: Add a fixed view to appear at the top of the list.
   * Spinner
     * An AdapterView that provides a scrollable list of items.
     * User can select one item from the list
