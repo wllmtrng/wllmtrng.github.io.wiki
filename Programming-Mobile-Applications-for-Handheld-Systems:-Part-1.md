@@ -54,7 +54,7 @@
   * Handling View Events
     * When creating custom views there are events that should be overridden.
       * `onFocusChanged()`
-      * `onKeyUp(), onKeyDown()
+      * `onKeyUp(), onKeyDown()`
       * `onWindowVisibilityChanged()`
 * ViewGroup
   * A ViewGroup is a invisible view that can contain other child Views. 
