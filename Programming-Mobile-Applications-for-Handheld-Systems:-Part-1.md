@@ -1,4 +1,4 @@
-[https://class.coursera.org/androidpart1-001](https://class.coursera.org/androidpart1-001)
+[https://class.coursera.org/androidpart1-003](https://class.coursera.org/androidpart1-003)
 
 ### Application Fundamentals and the Activity Class
 * Activity
@@ -88,6 +88,34 @@
   * Gallery
     * A ViewGroup showing a horizontally scrolling list
     * Items managed by a SpinnerAdapter
+* Layouts
+  * A generic viewgroup that defines a structure for the views it contains.
+  * LinearLayout
+    * Child views arranged in a single horizontal or vertical row.
+  * RelativeLayout
+    * Child views are positioned relative to each other and to parent view.
+  * TableLayout
+    * Child views are arranged into rows and columns.
+  * GridView
+    * Child views arranged in a two-dimensional, scrollable grid.
+* Menus and ActionBar
+  * Activities support menus
+  * Activities can
+    * Add items to a menu.
+    * Handle clicks on the menu items.
+  * Menu Types
+    * Options
+      * Menu shown when user presses the menu button.
+    * Context
+      * View-specific menu shown when user touches and holds the view.
+    * Submenu
+      * A Menu activated when user touches a visible menu item.
+    * Creating Menus
+      * Define menu resource in XML File.
+        * Store in res/menu/filename.xml.
+      * Inflate menu resource using menu inflater in `onCreate()`
+      * Handle item selection in appropriate `on...ItemsSelected()` methods.
+
 
 
     
