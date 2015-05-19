@@ -47,6 +47,14 @@ def sieveOfEratosthenes(n):
     return primes
 ```
 
+## All primes greater than 3 are in the form of `6k+/-1`
+```
+6k+2 is divisible by 2
+6k+3 is divisible by 3
+6k+4 is divisible by 2
+Only 6k+1 and 6k+5 are not divisible by either 2 or 3.
+Therefore all primes greater than 3 are in the form of 6k+/-1.
+```
 ## References
 * [http://en.wikipedia.org/wiki/Sieve_of_Eratosthenes](http://en.wikipedia.org/wiki/Sieve_of_Eratosthenes)
 * [http://stackoverflow.com/questions/5811151/why-do-we-check-upto-the-square-root-of-a-prime-number-to-determine-if-it-is-pri](http://stackoverflow.com/questions/5811151/why-do-we-check-upto-the-square-root-of-a-prime-number-to-determine-if-it-is-pri)
