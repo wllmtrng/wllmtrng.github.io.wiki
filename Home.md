@@ -5,10 +5,12 @@
 * [[Java FAQ]]
 
 ### On Android
-* [[Android API Reference]]
-* [[Android Diagrams]]
 * [[Android FAQ]]
-* [[Android Development Basics]]
+* [Android Tutorial for Beginners Part 1](http://www.raywenderlich.com/78574/android-tutorial-for-beginners-part-1)
+* [Android Tutorial for Beginners Part 2](http://www.raywenderlich.com/78576/android-tutorial-for-beginners-part-2)
+* [RelativeLayout example](http://www.mkyong.com/android/android-relativelayout-example/)
+* [LinearLayout example](http://www.mkyong.com/android/android-linearlayout-example/)
+* [Android Tutorial for Beginners Part 3](http://www.raywenderlich.com/78578/android-tutorial-for-beginners-part-3)
 
 ### On Project Tango
 * [[Project Tango Tablet SDK Specifications]]
@@ -19,7 +21,6 @@
 
 ### On Stuff I Learned from Project Euler
 * [[Prime Numbers]]
-
 
 ### On Online Courses
 * [[MITx: 15.390x Entrepreneurship 101: Who is your customer?]]
