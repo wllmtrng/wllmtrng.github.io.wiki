@@ -23,4 +23,3 @@
 
 ### On Online Courses
 * [[MITx: 15.390x Entrepreneurship 101: Who is your customer?]]
-* [[Programming Mobile Applications for Handheld Systems: Part 1]]
