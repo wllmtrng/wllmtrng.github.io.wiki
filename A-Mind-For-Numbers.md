@@ -13,4 +13,7 @@ What are the two modes the brain uses for thinking and how does the brain use th
   * Diffuse-mode thinking allows us to suddenly gain new insight on a problem we've been struggling with and is associated with "big-picture" perspectives. Diffuse-mode thinking is what happens when you relax your attention and just let your mind wander. This allows different areas of the brain to hook up and return valuable insights.
 
 What is the *Einstellung effect*?
-  *
+  * When an idea you already have in mind prevents a better idea or solution from being found.
+  * Because of this, sometimes you have to unlearn your erroneous older ideas in order to learn new ones.
+  * Switching modes from focused to diffuse can help free you from this effect.
+
