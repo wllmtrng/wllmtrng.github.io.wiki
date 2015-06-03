@@ -8,7 +8,7 @@ How To Excel At Math And Science (Even If You Flunked Algebra), Barbara Oakley, 
 
 ##### Summing It Up
 What are the two modes the brain uses for thinking and how does the brain use them?
-  * The brain switches between highly attentive states, focused mode, and resting state networks, diffuse mode. The brain frequently switches back and forth between these two modes during day to day activities.
+  * The brain switches between highly attentive states - focused mode, and resting state networks - diffuse mode. The brain frequently switches back and forth between these two modes during day to day activities.
   * Focused-mode thinking involves a direct approach to solving problems using rational, sequential, and analytical approaches. It is associated with the concentrating abilities of the brain's prefrontal cortex.
   * Diffuse-mode thinking allows us to suddenly gain new insight on a problem we've been struggling with and is associated with "big-picture" perspectives. Diffuse-mode thinking is what happens when you relax your attention and just let your mind wander. This allows different areas of the brain to hook up and return valuable insights.
 
