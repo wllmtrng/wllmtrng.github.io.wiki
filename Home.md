@@ -15,6 +15,8 @@
 ### On Apache Spark
 * [Resilient Distributed Datasets Paper](https://www.cs.berkeley.edu/~matei/papers/2012/nsdi_spark.pdf)
 
+### On Python
+* [Performance for Stripping Punctuation from String](http://stackoverflow.com/questions/265960/best-way-to-strip-punctuation-from-a-string-in-python)
 ### On Project Tango
 * [[Project Tango Tablet SDK Specifications]]
 * [[Project Tango Concepts]]
