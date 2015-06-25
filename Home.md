@@ -15,6 +15,9 @@
 ### On Apache Spark
 * [Resilient Distributed Datasets Paper](https://www.cs.berkeley.edu/~matei/papers/2012/nsdi_spark.pdf)
 
+### On Machine Learning
+* [Machine Learning :: Text feature extraction (tf-idf)](http://blog.christianperone.com/?p=1589)
+
 ### On Python
 * [Performance for Stripping Punctuation from String](http://stackoverflow.com/questions/265960/best-way-to-strip-punctuation-from-a-string-in-python)
 
