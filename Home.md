@@ -17,6 +17,7 @@
 
 ### On Machine Learning
 * [Machine Learning :: Text feature extraction (tf-idf)](http://blog.christianperone.com/?p=1589)
+* [Machine Learning :: Cosine Similarity for Vector Space Models](http://blog.christianperone.com/?p=2497)
 
 ### On Python
 * [Performance for Stripping Punctuation from String](http://stackoverflow.com/questions/265960/best-way-to-strip-punctuation-from-a-string-in-python)
