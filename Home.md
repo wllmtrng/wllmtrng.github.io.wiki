@@ -21,6 +21,7 @@
 
 ### On Python
 * [Performance for Stripping Punctuation from String](http://stackoverflow.com/questions/265960/best-way-to-strip-punctuation-from-a-string-in-python)
+* [Python Regular Expressions Google Guide](https://developers.google.com/edu/python/regular-expressions?csw=1)
 
 ### On Project Tango
 * [[Project Tango Tablet SDK Specifications]]
