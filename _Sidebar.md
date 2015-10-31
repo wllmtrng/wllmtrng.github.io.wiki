@@ -1,8 +1,7 @@
-
+### [[On Programming Languages]]
 ### On General Software Stuff
 * [[Real Time Operating System Overview]]
 * [[Singleton and Monostate Pattern]]
-* [[Java FAQ]]
 
 ### On Android
 * [[Android FAQ]]
@@ -19,21 +18,12 @@
 * [Machine Learning :: Text feature extraction (tf-idf)](http://blog.christianperone.com/?p=1589)
 * [Machine Learning :: Cosine Similarity for Vector Space Models](http://blog.christianperone.com/?p=2497)
 
-### On Python
-* [Performance for Stripping Punctuation from String](http://stackoverflow.com/questions/265960/best-way-to-strip-punctuation-from-a-string-in-python)
-* [Python Regular Expressions Google Guide](https://developers.google.com/edu/python/regular-expressions?csw=1)
-
 ### On Project Tango
 * [[Project Tango Tablet SDK Specifications]]
 * [[Project Tango Concepts]]
 
 ### On OpenCV Development on Android
 * [[OpenCV Android Getting Started]]
-
-### On R
-* [In R, why is \[ better than `subset`?](http://stackoverflow.com/questions/9860090/in-r-why-is-better-than-subset)
-* [Understanding exactly when a data.table is a reference to (vs a copy of) another data.table](http://stackoverflow.com/questions/10225098/understanding-exactly-when-a-data-table-is-a-reference-to-vs-a-copy-of-another)
-* [Fastest way to replace NAs in a large data.table](http://stackoverflow.com/questions/10225098/understanding-exactly-when-a-data-table-is-a-reference-to-vs-a-copy-of-another)
 
 ### On Stuff I Learned from Project Euler
 * [[Prime Numbers]]
