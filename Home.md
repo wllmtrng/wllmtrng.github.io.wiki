@@ -1,4 +1,6 @@
 ### [[On Programming Languages]]
+
+### On Other Subjects
 #### On General Software Stuff
 * [[Real Time Operating System Overview]]
 * [[Singleton and Monostate Pattern]]
