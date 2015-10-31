@@ -10,7 +10,7 @@
 #### On R
 * [In R, why is \[ better than `subset`?](http://stackoverflow.com/questions/9860090/in-r-why-is-better-than-subset)
 * [Understanding exactly when a data.table is a reference to (vs a copy of) another data.table](http://stackoverflow.com/questions/10225098/understanding-exactly-when-a-data-table-is-a-reference-to-vs-a-copy-of-another)
-* [Fastest way to replace NAs in a large data.table](http://stackoverflow.com/questions/10225098/understanding-exactly-when-a-data-table-is-a-reference-to-vs-a-copy-of-another)
+* [Fastest way to replace NAs in a large data.table](http://stackoverflow.com/questions/7235657/fastest-way-to-replace-nas-in-a-large-data-table)
 ### On Other Subjects
 
 #### On General Software Stuff
