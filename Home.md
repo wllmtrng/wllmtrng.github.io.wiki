@@ -1,7 +1,7 @@
 ### [[On Programming Languages]]
 
 ### On Software Architecture
-#### On Rest
+#### On REST
 [1]: http://www.restapitutorial.com
 [2]: http://restful-api-design.readthedocs.org/en/latest/
 [3]: http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
