@@ -12,6 +12,14 @@
 * [Understanding exactly when a data.table is a reference to (vs a copy of) another data.table](http://stackoverflow.com/questions/10225098/understanding-exactly-when-a-data-table-is-a-reference-to-vs-a-copy-of-another)
 * [Fastest way to replace NAs in a large data.table](http://stackoverflow.com/questions/7235657/fastest-way-to-replace-nas-in-a-large-data-table)
 
+### On Software Architecture
+#### On REST
+[1]: http://www.restapitutorial.com
+[2]: http://restful-api-design.readthedocs.org/en/latest/
+[3]: http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
+* REST API Overview at [restapitutorial][1]
+* RESTful lessons at [restful-api-design][2]
+* The Dissertation from which REST was conceived at [REST Architectural Style][3]
 ### On Other Subjects
 
 #### On General Software Stuff
