@@ -1,5 +1,23 @@
 This page contains to links to my notes and links to other pages that have helped me in the past. This wiki serves as an offline cache on the numerous subjects pertaining to how things work, what things are, and how to's on mainly computer science, programming, math, statistics, and software.
 
+
+- [On Programming](#on-programming)
+  - [Java](#java)
+  - [Python](#python)
+  - [R](#r)
+- [On Computer Science and Math](#on-computer-science-and-math)
+  - [Machine Learning](#machine-learning)
+  - [Number Theory](#number-theory)
+- [On Software](#on-software)
+  - [Git](#git)
+  - [REST](#rest)
+  - [Design Patterns](#design-patterns)
+  - [Android Framework](#android-framework)
+  - [Misc](#misc)
+- [On MOOC's](#on-moocs)
+- [On Hardware](#on-hardware)
+  - [Project Tango](#project-tango)
+
 ## On Programming
 ### Java
 * [[Java FAQ]]
