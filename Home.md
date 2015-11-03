@@ -20,7 +20,8 @@ This page contains to links to my notes and links to other pages that have helpe
 
 ## On Programming
 ### Java
-* [[Java FAQ]]
+* [[Java Access Level Modifiers]]
+* [[Java @Override Annotation]]
 
 ### Python
 * [Performance for Stripping Punctuation from String](http://stackoverflow.com/questions/265960/best-way-to-strip-punctuation-from-a-string-in-python)
