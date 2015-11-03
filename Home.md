@@ -75,6 +75,7 @@ This page contains to links to my notes and links to other pages that have helpe
 
 ## On MOOC's
 * [[MITx: 15.390x Entrepreneurship 101: Who is your customer?]]
+* [[Coursera: Andrew Ng's Machine Learning]]
 
 ## On Hardware
 ### Project Tango
