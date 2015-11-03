@@ -71,6 +71,7 @@ This page contains to links to my notes and links to other pages that have helpe
 * [[Real Time Operating System Overview]]
 * [[OpenCV Android Getting Started]]
 * [Apache Spark: Resilient Distributed Datasets Paper](https://www.cs.berkeley.edu/~matei/papers/2012/nsdi_spark.pdf)
+* [Setup Ghost for Github Pages](https://stefanscherer.github.io/setup-ghost-for-github-pages/)
 
 ## On MOOC's
 * [[MITx: 15.390x Entrepreneurship 101: Who is your customer?]]
