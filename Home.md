@@ -68,7 +68,7 @@ This page contains to links to my notes and links to other pages that have helpe
 * [Android Tutorial for Beginners Part 3](http://www.raywenderlich.com/78578/android-tutorial-for-beginners-part-3)
 
 ### Misc
-* [[Priority Inversion Problem]](http://research.microsoft.com/en-us/um/people/mbj/Mars_Pathfinder/Mars_Pathfinder.html)
+* [Priority Inversion Problem](http://research.microsoft.com/en-us/um/people/mbj/Mars_Pathfinder/Mars_Pathfinder.html)
 * [[Real Time Operating System Overview]]
 * [[OpenCV Android Getting Started]]
 * [Apache Spark: Resilient Distributed Datasets Paper](https://www.cs.berkeley.edu/~matei/papers/2012/nsdi_spark.pdf)
