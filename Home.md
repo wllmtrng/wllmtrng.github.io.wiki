@@ -7,7 +7,7 @@ This page contains to links to my notes and links to other pages that have helpe
   - [R](#r)
 - [On Computer Science and Math](#on-computer-science-and-math)
   - [Machine Learning](#machine-learning)
-  - [Linear Algebra](#linear-algebra)
+  - [Linear Algebra](#linear-algebra)
   - [Number Theory](#number-theory)
 - [On Software](#on-software)
   - [Git](#git)
@@ -40,6 +40,7 @@ This page contains to links to my notes and links to other pages that have helpe
 
 ### Linear Algebra
 * [A Geometric Interpretation of the Covariance Matrix](http://www.visiondummy.com/2014/04/geometric-interpretation-covariance-matrix)
+
 ### Number Theory
 * [[Prime Numbers]]
 
