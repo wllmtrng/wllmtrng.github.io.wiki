@@ -3,6 +3,7 @@ This page contains to links to my notes and links to other pages that have helpe
 ## Table of Contents
 - [On Programming](#on-programming)
   - [Java](#java)
+  - [Javascript](#javascript)
   - [Python](#python)
   - [R](#r)
 - [On Computer Science and Math](#on-computer-science-and-math)
@@ -23,6 +24,9 @@ This page contains to links to my notes and links to other pages that have helpe
 ### Java
 * [[Java Access Level Modifiers]]
 * [[Java @Override Annotation]]
+
+### Javascript
+* [Article on lodash](http://colintoh.com/blog/lodash-10-javascript-utility-functions-stop-rewriting)
 
 ### Python
 * [Performance for Stripping Punctuation from String](http://stackoverflow.com/questions/265960/best-way-to-strip-punctuation-from-a-string-in-python)
