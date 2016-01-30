@@ -27,6 +27,7 @@ This page contains to links to my notes and links to other pages that have helpe
 
 ### Javascript
 * [Article on lodash](http://colintoh.com/blog/lodash-10-javascript-utility-functions-stop-rewriting)
+* [Bind, Call, and Apply](http://javascriptissexy.com/javascript-apply-call-and-bind-methods-are-essential-for-javascript-professionals/)
 * [Call vs. Apply](http://hangar.runway7.net/javascript/difference-call-apply)
 
 ### Python
