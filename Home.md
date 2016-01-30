@@ -27,6 +27,7 @@ This page contains to links to my notes and links to other pages that have helpe
 
 ### Javascript
 * [Article on lodash](http://colintoh.com/blog/lodash-10-javascript-utility-functions-stop-rewriting)
+* [Call vs. Apply](http://hangar.runway7.net/javascript/difference-call-apply)
 
 ### Python
 * [Performance for Stripping Punctuation from String](http://stackoverflow.com/questions/265960/best-way-to-strip-punctuation-from-a-string-in-python)
