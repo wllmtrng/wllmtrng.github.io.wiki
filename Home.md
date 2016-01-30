@@ -1,34 +1,4 @@
 This page contains to links to my notes and links to other pages that have helped me in the past. This wiki serves as an offline cache on the numerous subjects pertaining to how things work, what things are, and how to's on mainly computer science, programming, math, statistics, and software.
-<!-- toc -->
-* [Getting Started](#getting-started)
-* [Usage](#usage)
-* [Options](#options)
-  * [template](#template)
-  * [bullet](#bullet)
-  * [maxDepth](#maxdepth)
-  * [firsth1](#firsth1)
-  * [omit](#omit)
-  * [clean](#clean)
-  * [blacklist](#blacklist)
-  * [allowedChars](#allowedchars)
-* [API](#api)
-  * [toc](#toc)
-  * [toc.insert](#tocinsert)
-  * [toc.add](#tocadd)
-  * [toc.raw](#tocraw)
-* [Contributing](#contributing)
-* [Author](#author)
-* [License](#license)
-
-<!-- toc stop -->
-
-## Getting Started
-
-Install the module with [npm](npmjs.org):
-
-```bash
-npm i -g marked-toc --save
-```
 
 ## Table of Contents
 - [On Programming](#on-programming)
