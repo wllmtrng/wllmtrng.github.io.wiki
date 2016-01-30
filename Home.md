@@ -1,8 +1,8 @@
 This page contains to links to my notes and links to other pages that have helped me in the past. This wiki serves as an offline cache on the numerous subjects pertaining to how things work, what things are, and how to's on mainly computer science, programming, math, statistics, and software.
 
 ## Table of Contents
-- [On Programming](##on-programming)
-  - [Java](###java)
+- [On Programming](#on-programming)
+  - [Java](#Java)
   - [Javascript](#javascript)
   - [Python](#python)
   - [R](#r)
