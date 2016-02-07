@@ -30,6 +30,7 @@ This page contains to links to my notes and links to other pages that have helpe
 * [Mastering This](http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it/)
 * [Bind, Call, and Apply](http://javascriptissexy.com/javascript-apply-call-and-bind-methods-are-essential-for-javascript-professionals/)
 * [Call vs. Apply](http://hangar.runway7.net/javascript/difference-call-apply)
+* [JSPerf Closures vs Prototypes](https://jsperf.com/prototype-vs-closures/34)
 
 ### Python
 * [Performance for Stripping Punctuation from String](http://stackoverflow.com/questions/265960/best-way-to-strip-punctuation-from-a-string-in-python)
